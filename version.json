@@ -1,6 +1,7 @@
 {
-  "android": {"version": "1.0.1", "link": "https://www.mediafire.com/folder/qofxla0qx45yu/Scarecrow_Xtation"},
-  "pc": {"version": "1.0.1", "link": "https://www.mediafire.com/folder/qofxla0qx45yu/Scarecrow_Xtation"},
-  "linux": {"version": "1.0.1", "link": "https://www.mediafire.com/folder/qofxla0qx45yu/Scarecrow_Xtation"},
+  "android": {"version": "1.0.2", "link": "https://www.mediafire.com/folder/qofxla0qx45yu/Scarecrow_Xtation"},
+  "pc": {"version": "1.0.2", "link": "https://www.mediafire.com/folder/qofxla0qx45yu/Scarecrow_Xtation"},
+  "linux": {"version": "1.0.2", "link": "https://www.mediafire.com/folder/qofxla0qx45yu/Scarecrow_Xtation"},
+  "mac": {"version": "1.0.2", "link": "https://www.mediafire.com/folder/qofxla0qx45yu/Scarecrow_Xtation"},
   "iphone": {"version": "1.0.0", "link": ""}
 }
